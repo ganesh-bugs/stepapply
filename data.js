@@ -12,11 +12,11 @@ window.STEP_DATA = {
     { name: "Andhra Pradesh", url: "https://forms.gle/cGpEw2C4RvJwYS4aA", open: false },
     { name: "Delhi", url: "https://forms.gle/6Fk9uNTz2c5cH98p6", open: false },
     { name: "Kerala", url: "https://forms.gle/EyhjkSA1FYp4Ud518", open: false },
-    { name: "Maharashtra", url: "https://forms.gle/wiriKTGSeroweKAz8", open: false },
+    { name: "Maharashtra", url: "https://forms.gle/wiriKTGSeroweKAz8", open: true },
     { name: "Odisha", url: "", open: false },
     { name: "Telangana", url: "https://forms.gle/HBYK5gmMu5FKBHC96", open: false },
     { name: "Uttar Pradesh", url: "https://forms.gle/z2QeU7znrJ1s2PTR8", open: false },
-    { name: "Uttarakhand", url: "https://forms.gle/z2QeU7znrJ1s2PTR8", open: false },
+    { name: "Uttarakhand", url: "", open: false },
     { name: "West Bengal", url: "https://forms.gle/w6drjYUfgQ2ymZMK7", open: false }
   ]
 };
